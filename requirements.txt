@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langchain_community
+langchain_core
+langchain-google-genai
+langchain-huggingface
+faiss-cpu
+python-dotenv
+pydantic
+requests
+sentence-transformers
